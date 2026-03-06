@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Log In - English CBT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="neu-container">
+        <h1>Welcome Back</h1>
+        <p>Log in to access your dashboard</p>
+        <p id="error-msg" style="color: #e53e3e; display: none; font-weight: bold; margin-bottom: 10px;"></p>
+        <form id="login-form">
+            <input type="email" id="login-email" placeholder="Email Address" required>
+            <input type="password" id="login-password" placeholder="Password" required>
+            <button type="submit" class="btn">Log In</button>
+        </form>
+        <p style="margin-top: 20px;">No account? <a href="signup.html" style="color: #3182ce;">Sign Up</a></p>
+    </div>
+    <script src="auth.js"></script>
+</body>
+</html>

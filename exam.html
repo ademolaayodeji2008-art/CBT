@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>English Exam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="neu-container large">
+        <header style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #cbd5e0; padding-bottom: 15px; margin-bottom: 20px;">
+            <h2 id="exam-title">English Exam</h2>
+            <div style="color: #e53e3e; padding: 10px 20px; border-radius: 10px; font-weight: bold; box-shadow: inset 4px 4px 8px rgb(163,177,198,0.4), inset -4px -4px 8px rgba(255,255,255, 0.5);">
+                Time Left: <span id="timer">30</span>s
+            </div>
+        </header>
+
+        <p style="text-align: left; font-weight: bold;">Question <span id="current-q-index">1</span> of <span id="total-qs">20</span></p>
+        <h2 id="question-text" style="text-align: left; margin: 20px 0;">Loading question...</h2>
+
+        <div id="options-container" style="display: flex; flex-direction: column; text-align: left; margin-bottom: 30px;">
+            </div>
+
+        <button id="next-btn" class="btn" disabled>Next Question</button>
+    </div>
+    <script src="exam.js"></script>
+</body>
+</html>

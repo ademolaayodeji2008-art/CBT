@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - English CBT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="neu-container large">
+        <header style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #cbd5e0; padding-bottom: 15px; margin-bottom: 30px;">
+            <h2>Hello, <span id="student-name"></span></h2>
+            <button id="logout-btn" class="btn" style="width: auto; padding: 10px 20px; color: #e53e3e;">Log Out</button>
+        </header>
+        
+        <div style="padding: 30px; border-radius: 15px; box-shadow: inset 4px 4px 8px rgb(163,177,198,0.4), inset -4px -4px 8px rgba(255,255,255, 0.5);">
+            <h3>English Proficiency Exam</h3>
+            <p style="margin: 15px 0;">This exam consists of 20 questions. You have exactly 30 seconds to answer each question. The timer resets after every question.</p>
+            <button id="start-exam-btn" class="btn" style="max-width: 300px; margin-top: 20px;">Start Exam Now</button>
+        </div>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+</html>
